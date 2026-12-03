@@ -1,0 +1,1 @@
+SELECT (SELECT COUNT(*) FROM users) as users, (SELECT COUNT(*) FROM recycling_stations) as stations, (SELECT COUNT(*) FROM categories) as categories, (SELECT COUNT(*) FROM e_waste_reports) as reports, (SELECT COUNT(*) FROM assignments) as assignments;

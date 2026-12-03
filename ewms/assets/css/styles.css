@@ -1,0 +1,105 @@
+/* Custom styles for EWMS */
+
+.hero {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.card {
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Form styles */
+.form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Dashboard styles */
+.sidebar {
+    min-height: 100vh;
+    background: #343a40;
+    color: white;
+}
+
+.sidebar a {
+    color: rgba(255,255,255,.8);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    transition: all 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,.1);
+    color: white;
+    padding-left: 25px;
+}
+
+.sidebar a.active {
+    background: #28a745;
+    color: white;
+}
+
+.main-content {
+    padding: 20px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Status badges */
+.badge-pending { background: #ffc107; color: #212529; }
+.badge-assigned { background: #17a2b8; color: white; }
+.badge-collected { background: #007bff; color: white; }
+.badge-processed { background: #28a745; color: white; }
+.badge-cancelled { background: #dc3545; color: white; }
+
+/* Responsive tables */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* Loading spinner */
+.spinner {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #28a745;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Print styles */
+@media print {
+    .no-print, .sidebar, .navbar {
+        display: none !important;
+    }
+    .main-content {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
